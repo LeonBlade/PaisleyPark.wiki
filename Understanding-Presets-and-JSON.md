@@ -1,4 +1,3 @@
-# Understanding Presets and JSON
 This page will try to explain more about how presets are saved, and what JSON is and how you can understand it more for use in other applications of Paisley Park.
 
 ## Presets
