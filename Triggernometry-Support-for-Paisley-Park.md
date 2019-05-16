@@ -46,9 +46,9 @@ It's important to note that you do not need to send each waymark when sending a 
 
 This will turn "C" waymark off entirely.
 
-![Wave for Waymarks](https://i.gyazo.com/0443553a09d3111dcd3ad901ca6ac834.gif)
+[Wave for Waymarks](https://i.gyazo.com/37fdffee8f1b32d11363ee34209c3006.mp4)
 
 Now, we can click `Test action` or go ahead and click `Add` and `Save Changes` to finish creating the trigger.  Now, when you wave in game, you'll place down some waymarks!
 
 ## Summary
-As you can see, placing waymarks with Triggernometry is easy!  For users who understand how to create complex triggers, this should be a breeze for you. If you'd like to see new functionality, please feel free to create a [new Issues](https://github.com/LeonBlade/PaisleyPark/issues/new) and explain what you'd like to see.
+As you can see, placing waymarks with Triggernometry is easy!  For users who understand how to create complex triggers, this should be a breeze for you. If you'd like to see new functionality for Paisley Park's HTTP requests, please feel free to create a [new Issues](https://github.com/LeonBlade/PaisleyPark/issues/new) and explain what you'd like to see.
